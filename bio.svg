@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" width="460" height="320" fill="none">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Name -->
+  <text x="8" y="114" class="sans" font-size="52" font-weight="800" fill="#f0f6fc" letter-spacing="-0.03em">Mahe</text>
+
+  <!-- Bio -->
+  <text x="8" y="156" class="sans" font-size="16" fill="#8b949e">just a lazy nerd who lifts heavy things and</text>
+  <text x="8" y="180" class="sans" font-size="16" fill="#8b949e">occasionally breaks stuff.</text>
+  <text x="8" y="206" class="sans" font-size="16" fill="#8b949e">this profile is mostly my brain-dump corner.</text>
+
+  <!-- Pills on one crisp line -->
+  <rect x="8" y="232" width="122" height="28" rx="6" fill="rgba(110,118,129,0.22)"/>
+  <text x="69" y="250" text-anchor="middle" class="mono" font-size="12" fill="#c9d1d9">sleep: optional</text>
+
+  <text x="142" y="250" text-anchor="middle" class="sans" font-size="14" fill="#6e7681">·</text>
+
+  <rect x="154" y="232" width="118" height="28" rx="6" fill="rgba(110,118,129,0.22)"/>
+  <text x="213" y="250" text-anchor="middle" class="mono" font-size="12" fill="#c9d1d9">gym: mandatory</text>
+
+  <text x="284" y="250" text-anchor="middle" class="sans" font-size="14" fill="#6e7681">·</text>
+
+  <rect x="296" y="232" width="136" height="28" rx="6" fill="rgba(110,118,129,0.22)"/>
+  <text x="364" y="250" text-anchor="middle" class="mono" font-size="12" fill="#c9d1d9">commits: whenever</text>
+</svg>
